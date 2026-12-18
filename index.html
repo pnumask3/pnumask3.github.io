@@ -361,7 +361,7 @@ footer{margin-top:clamp(96px,12vw,160px);background:#0b0b0c;border-top:1px solid
       <li class="slide"><p><b>마스크 두 장, 패턴 일곱 개.</b> 패턴 1과 패턴 2를 차례로 노광해서 15 × 15 mm 칩 하나를 만듭니다.</p><img src="img/A_chip.webp" alt="칩 전체 렌더"></li>
       <li class="slide"><p><b>미로로 먼저 확인.</b> 벽은 패턴 1, 길은 패턴 2에 있습니다. 길이 벽에 닿으면 95 µm 이상 틀어진 것입니다.</p><img src="img/A_maze.webp" alt="미로와 탈출 경로"></li>
       <li class="slide"><p><b>5 µm 단위 버니어.</b> 눈금 간격이 150 µm, 155 µm인 두 자를 맞대고, 가장 잘 맞는 눈금 번호로 오차를 읽습니다.</p><img src="img/A_vernier.webp" alt="버니어 눈금"></li>
-      <li class="slide"><p><b>오차를 15배로 키우는 모아레.</b> 주기 60 µm, 64 µm 동심원을 겹치면 작은 어긋남이 큰 무늬 이동으로 보입니다.</p><img src="img/A_bull.webp" alt="과녁 모아레"></li>
+      <li class="slide"><p><b>오차를 15배로 키우는 모아레.</b> 주기 60 µm, 64 µm 동심원을 겹치면 작은 어긋남이 큰 무늬 이동으로 보입니다.</p><img src="img/A_bull.webp" alt="원 모아레"></li>
       <li class="slide"><p><b>두 층이 맞아야 읽히는 QR.</b> 데이터를 두 패턴에 반씩 나눠 넣어서, 정렬이 잘 된 칩에서만 스캔됩니다.</p><img src="img/A_qr.webp" alt="두 층이 겹친 QR"></li>
     </ul>
     <div class="car-ctrl">
@@ -462,11 +462,11 @@ footer{margin-top:clamp(96px,12vw,160px);background:#0b0b0c;border-top:1px solid
   </div>
   <div class="wide bento">
     <article class="tile t-bull rv" id="p-bull">
-      <p class="k">과녁 모아레</p>
+      <p class="k">원 모아레</p>
       <h3>오차를 15배로 키워서 본다</h3>
       <p>패턴 1에는 주기 60 µm, 패턴 2에는 주기 64 µm 동심원을 넣었습니다. 두 층이 d만큼 어긋나면 <b>모아레 무늬의 중심이 반대 방향으로 15d</b>만큼 움직입니다.</p>
       <p class="spec">반경 <span>3.81 mm</span> · 범위 <span>±32 µm</span></p>
-      <div class="media"><img src="img/A_bull.webp" alt="과녁 모아레 렌더"></div>
+      <div class="media"><img src="img/A_bull.webp" alt="원 모아레 렌더"></div>
     </article>
     <article class="tile t-maze rv" id="p-maze">
       <p class="k">미로 + 탈출 경로</p>
@@ -557,7 +557,7 @@ footer{margin-top:clamp(96px,12vw,160px);background:#0b0b0c;border-top:1px solid
       <li class="rv"><span class="n">02</span><span class="v">≥ 95 µm</span><b>미로</b><small>저배율 현미경</small><p>길이 벽에 닿으면 이 정도 이상 틀어진 것입니다.</p></li>
       <li class="rv"><span class="n">03</span><span class="v grad">≈ 20 µm</span><b>QR</b><small>휴대폰 카메라</small><p>스캔이 되면 오차가 대략 20 µm 이내입니다.</p></li>
       <li class="rv"><span class="n">04</span><span class="v">5 µm</span><b>버니어 X · Y</b><small>현미경</small><p>가장 잘 맞는 눈금 번호 k로 <code>Δ = −5k µm</code>. ±50 µm까지 읽습니다.</p></li>
-      <li class="rv"><span class="n">05</span><span class="v grad">×15</span><b>과녁 모아레</b><small>현미경</small><p>무늬 중심이 움직인 거리를 15로 나누면 오차입니다. 방향은 반대이고, ±32 µm까지 읽습니다.</p></li>
+      <li class="rv"><span class="n">05</span><span class="v grad">×15</span><b>원 모아레</b><small>현미경</small><p>무늬 중심이 움직인 거리를 15로 나누면 오차입니다. 방향은 반대이고, ±32 µm까지 읽습니다.</p></li>
       <li class="rv"><span class="n">06</span><span class="v">θ</span><b>회전</b><small>직선 모아레 · 교차 계산</small><p>직선 모아레의 줄무늬가 약 15θ 기울어집니다.</p></li>
     </ol>
 
@@ -575,7 +575,7 @@ footer{margin-top:clamp(96px,12vw,160px);background:#0b0b0c;border-top:1px solid
           <li data-r="qr"><span class="dot"></span><span class="k">QR</span><span class="v"></span></li>
           <li data-r="vx"><span class="dot"></span><span class="k">버니어 X</span><span class="v"></span></li>
           <li data-r="vy"><span class="dot"></span><span class="k">버니어 Y</span><span class="v"></span></li>
-          <li data-r="moire"><span class="dot"></span><span class="k">과녁 모아레</span><span class="v"></span></li>
+          <li data-r="moire"><span class="dot"></span><span class="k">원 모아레</span><span class="v"></span></li>
         </ul>
       </div>
       <figure>
@@ -584,9 +584,9 @@ footer{margin-top:clamp(96px,12vw,160px);background:#0b0b0c;border-top:1px solid
             <button type="button" data-v="real" aria-pressed="true">무늬만</button>
             <button type="button" data-v="layers" aria-pressed="false">선까지</button>
           </div>
-          <span class="cap" style="margin:0">과녁 중심부 3.2 mm</span>
+          <span class="cap" style="margin:0">원 모아레 중심부 3.2 mm</span>
         </div>
-        <canvas id="moire" width="560" height="560" aria-label="과녁 모아레 시뮬레이션"></canvas>
+        <canvas id="moire" width="560" height="560" aria-label="원 모아레 시뮬레이션"></canvas>
         <figcaption class="cap">점선은 칩 중심, 흰 십자는 모아레 중심(−15·Δ)입니다. ‘무늬만’은 저배율 현미경으로 볼 때처럼 밝기만 표시합니다.</figcaption>
       </figure>
       <div class="verniers">
@@ -650,7 +650,7 @@ footer{margin-top:clamp(96px,12vw,160px);background:#0b0b0c;border-top:1px solid
       <li><figure><button class="cadbtn" type="button" data-img="img/P_chip_full.webp" data-w="1512" data-h="2016" data-title="현상 후 칩 전체" data-sub="15 × 15 mm 칩 위의 PR 패턴"><img src="img/P_chip.webp?v=3" alt="현상 후 칩 전체" loading="lazy" width="960" height="720"><span class="zb">⤢ 확대해서 보기</span></button><figcaption>현상 후 칩 전체<small>15 × 15 mm 칩 위의 PR 패턴</small></figcaption></figure></li>
       <li><figure><button class="cadbtn" type="button" data-img="img/P_qr_full.webp" data-w="1280" data-h="1024" data-title="QR" data-sub="패턴 1에 들어간 절반"><img src="img/P_qr.webp?v=3" alt="현상 후 QR 패턴 광학현미경 사진" loading="lazy" width="960" height="720"><span class="zb">⤢ 확대해서 보기</span></button><figcaption>QR<small>패턴 1에 들어간 절반</small></figcaption></figure></li>
       <li><figure><button class="cadbtn" type="button" data-img="img/P_maze_full.webp" data-w="1280" data-h="1024" data-title="미로" data-sub="패턴 1의 벽, 12 × 12칸"><img src="img/P_maze.webp?v=3" alt="현상 후 미로 패턴 광학현미경 사진" loading="lazy" width="960" height="720"><span class="zb">⤢ 확대해서 보기</span></button><figcaption>미로<small>패턴 1의 벽, 12 × 12칸</small></figcaption></figure></li>
-      <li><figure><button class="cadbtn" type="button" data-img="img/P_moire_full.webp" data-w="1280" data-h="1024" data-title="과녁 모아레" data-sub="주기 60 µm 동심원"><img src="img/P_moire.webp?v=3" alt="현상 후 과녁 모아레 광학현미경 사진" loading="lazy" width="960" height="720"><span class="zb">⤢ 확대해서 보기</span></button><figcaption>과녁 모아레<small>주기 60 µm 동심원</small></figcaption></figure></li>
+      <li><figure><button class="cadbtn" type="button" data-img="img/P_moire_full.webp" data-w="1280" data-h="1024" data-title="원 모아레" data-sub="주기 60 µm 동심원"><img src="img/P_moire.webp?v=3" alt="현상 후 원 모아레 광학현미경 사진" loading="lazy" width="960" height="720"><span class="zb">⤢ 확대해서 보기</span></button><figcaption>원 모아레<small>주기 60 µm 동심원</small></figcaption></figure></li>
       <li><figure><button class="cadbtn" type="button" data-img="img/P_lines_full.webp" data-w="1280" data-h="1024" data-title="선폭 테스트 · 직선 모아레" data-sub="15~100 µm 선, 세로·가로 3줄씩"><img src="img/P_lines.webp?v=3" alt="현상 후 선폭 테스트와 직선 모아레" loading="lazy" width="960" height="720"><span class="zb">⤢ 확대해서 보기</span></button><figcaption>선폭 테스트 · 직선 모아레<small>15~100 µm 선, 세로·가로 3줄씩</small></figcaption></figure></li>
       <li><figure><button class="cadbtn" type="button" data-img="img/P_vernier_full.webp" data-w="1280" data-h="1024" data-title="버니어" data-sub="150 µm 간격 눈금"><img src="img/P_vernier.webp?v=3" alt="현상 후 버니어 눈금" loading="lazy" width="960" height="720"><span class="zb">⤢ 확대해서 보기</span></button><figcaption>버니어<small>150 µm 간격 눈금</small></figcaption></figure></li>
     </ul>
