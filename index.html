@@ -226,6 +226,8 @@ sup a{text-decoration:none}
 .gtrack::-webkit-scrollbar{display:none}
 .gcard{flex:0 0 min(400px,78%);scroll-snap-align:start}
 .gcard figure{margin:0}
+.gphoto{aspect-ratio:4/3;border-radius:24px;overflow:hidden;background:#212830}
+.gphoto img{display:block;width:100%;height:100%;object-fit:cover}
 .ph{aspect-ratio:4/3;border-radius:24px;background:repeating-linear-gradient(-45deg,var(--tile) 0 14px,#18181b 14px 15px);border:1px dashed #3a3a3f;display:grid;place-items:center}
 .ph span{font-size:13px;font-weight:600;color:var(--muted);background:var(--bg);padding:6px 12px;border-radius:999px}
 .gcard figcaption{margin-top:14px;font-size:17px;font-weight:700}
@@ -612,7 +614,7 @@ footer{margin-top:clamp(96px,12vw,160px);background:#0b0b0c;border-top:1px solid
   <div class="wrap">
     <p class="kicker">제작 기록</p>
     <h2 class="hl-l rv">설계에서 칩까지.</h2>
-    <p class="lead rv">제출한 CAD 도면은 눌러서 µm 단위까지 확대해 볼 수 있습니다. 공정 사진은 <b>진행되는 대로</b> 추가할 예정입니다.</p>
+    <p class="lead rv">제출한 CAD 도면은 눌러서 µm 단위까지 확대해 볼 수 있습니다. 아래 공정 사진은 실제 실험에서 찍었습니다. 1차 리프트오프에서 금속이 남지 않아 <b>2차 노광과 증착은 진행하지 못했습니다.</b></p>
   </div>
   <div class="gal">
     <ul class="gtrack" id="gtrack" aria-label="제작 기록 사진">
@@ -620,9 +622,10 @@ footer{margin-top:clamp(96px,12vw,160px);background:#0b0b0c;border-top:1px solid
       <li class="gcard"><figure><button class="cadbtn" type="button" data-cad="img/cad_p2.svg" data-title="CAD · 패턴 2 원본" data-sub="AutoCAD 도면, 1 unit = 1 µm"><img src="img/cad_p2.svg" alt="CAD · 패턴 2 원본" loading="lazy" width="400" height="300"><span class="zb">⤢ 확대해서 보기</span></button><figcaption>CAD · 패턴 2 원본<small>AutoCAD 도면, 1 unit = 1 µm</small></figcaption></figure></li>
       <li class="gcard"><figure><button class="cadbtn" type="button" data-cad="img/cad_p1r.svg" data-title="CAD · 패턴 1 region" data-sub="15 mm 프레임 − 패턴 = 빛을 막는 부분"><img src="img/cad_p1r.svg" alt="CAD · 패턴 1 region" loading="lazy" width="400" height="300"><span class="zb">⤢ 확대해서 보기</span></button><figcaption>CAD · 패턴 1 region<small>15 mm 프레임 − 패턴 = 빛을 막는 부분</small></figcaption></figure></li>
       <li class="gcard"><figure><button class="cadbtn" type="button" data-cad="img/cad_p2r.svg" data-title="CAD · 패턴 2 region" data-sub="15 mm 프레임 − 패턴 = 빛을 막는 부분"><img src="img/cad_p2r.svg" alt="CAD · 패턴 2 region" loading="lazy" width="400" height="300"><span class="zb">⤢ 확대해서 보기</span></button><figcaption>CAD · 패턴 2 region<small>15 mm 프레임 − 패턴 = 빛을 막는 부분</small></figcaption></figure></li>
-      <li class="gcard"><figure><div class="ph"><span>사진 준비 중</span></div><figcaption>1차 증착 · 리프트오프 후<small>패턴 1 금속</small></figcaption></figure></li>
-      <li class="gcard"><figure><div class="ph"><span>사진 준비 중</span></div><figcaption>2차 증착 후<small>두 층 겹침</small></figcaption></figure></li>
-      <li class="gcard"><figure><div class="ph"><span>사진 준비 중</span></div><figcaption>현미경 측정<small>버니어 · 모아레 · 미로</small></figcaption></figure></li>
+      <li class="gcard"><figure><div class="gphoto"><img src="img/P_qr_pr.webp" alt="현상 후 QR 부분 PR 패턴" loading="lazy" width="800" height="600"></div><figcaption>1차 현상 후 · QR<small>PR 패턴 광학현미경 사진</small></figcaption></figure></li>
+      <li class="gcard"><figure><div class="gphoto"><img src="img/P_moire_pr.webp" alt="현상 후 과녁 모아레 부분 PR 패턴" loading="lazy" width="800" height="600"></div><figcaption>1차 현상 후 · 과녁 모아레<small>주기 60 µm 동심원 PR 패턴</small></figcaption></figure></li>
+      <li class="gcard"><figure><div class="gphoto"><img src="img/P_dep.webp" alt="1차 증착 직후 시료" loading="lazy" width="800" height="600"></div><figcaption>1차 증착 직후<small>Cr 10 nm + Ag 50 nm</small></figcaption></figure></li>
+      <li class="gcard"><figure><div class="gphoto"><img src="img/P_liftoff.webp" alt="리프트오프 후 떨어져 나간 금속 조각" loading="lazy" width="800" height="600"></div><figcaption>1차 리프트오프 후<small>금속막이 패턴째 떨어져 나감</small></figcaption></figure></li>
     </ul>
     <div class="wrap paddles">
       <button class="roundbtn" id="gPrev" type="button" aria-label="이전 사진"><svg width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="M8 2L2 8l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
